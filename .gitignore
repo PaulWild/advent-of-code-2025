@@ -1,0 +1,9 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+.idea
+.devcontainer
+.DS_Store
+AdventOfCode.sln.DotSettings.user
