@@ -23,6 +23,8 @@
 	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=563cb3b4_002De164_002D4a62_002Db30b_002D7da79dbe4749/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="CombinationsTests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;xUnit::B8EDE237-FA5F-4415-B5C1-2E0D76B3CFC4::net10.0::AdventOfCode.Tests.Days.Day01Tests&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::B8EDE237-FA5F-4415-B5C1-2E0D76B3CFC4::net10.0::AdventOfCode.Tests.Days.Day02Tests.PartOne_WhenCalled_ReturnsCorrectTestAnswer&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::B8EDE237-FA5F-4415-B5C1-2E0D76B3CFC4::net10.0::AdventOfCode.Tests.Days.Day02Tests&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String>
 	
