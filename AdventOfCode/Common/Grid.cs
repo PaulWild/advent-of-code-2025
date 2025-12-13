@@ -40,12 +40,12 @@ public static class Grid
         if (grid.ContainsKey((x + 1, y)) && grid[(x+1, y)]!.Equals('.') || grid.ContainsKey((x+1, y)) && grid[(x+1, y)]!.Equals('>')) yield return (x + 1, y);
         
     }
-
-
+    
     //C# % operator is not a fucking modulus operator 
     public static int Mod(int x, int m) {
         return (x%m + m)%m;
     }
+    
     public static IEnumerable<(int x, int y)> InfiniteDirectNeighbours<T>(this Dictionary<(int x, int y), T> grid,
         (int x, int y) location, int maxX, int maxY)
     {
